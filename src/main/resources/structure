@@ -1,0 +1,43 @@
+com.vote.app
+├── DemoApplication
+├── config
+│   ├── SecurityConfig
+│   ├── JwtRequestFilter
+│   ├── JwtUtil
+│   ├── CustomUserDetailsService
+│   └── OpenApiConfig
+├── controller
+│   ├── AuthController
+│   ├── CitizenController
+│   └── AdminController
+├── service
+│   ├── CitizenService
+│   ├── CitizenServiceImpl
+│   ├── AdminService
+│   └── AdminServiceImpl
+├── repository
+│   ├── ...
+├── entity
+│   ├── ...
+├── dto                     ← all DTOs here
+│   ├── CitizenLoginRequest.java
+│   ├── AdminLoginRequest.java
+│   ├── VoteRequest.java
+│   ├── JwtResponse.java
+│   ├── CandidatResponse.java
+│   ├── ElectionResultResponse.java
+│   ├── CandidatResultResponse.java
+│   └── (other DTOs)
+├── mapper
+│   └── CandidatMapper.java
+├── exception
+│   ├── GlobalExceptionHandler
+│   ├── ErrorResponse
+│   ├── ResourceNotFoundException
+│   └── BusinessRuleException
+└── enums
+    ├── Sexe
+    ├── TypeCandidat
+    ├── TypeElection
+    ├── StatutElection
+    └── RoleAdmin

@@ -1,0 +1,15 @@
+// package com.vote.app.repository;
+
+// public class AdministrateurRepository {
+
+// }
+// AdministrateurRepository.java
+package com.vote.app.repository;
+
+import com.vote.app.entity.Administrateur;
+import org.springframework.data.jpa.repository.JpaRepository;
+import java.util.Optional;
+
+public interface AdministrateurRepository extends JpaRepository<Administrateur, Long> {
+    Optional<Administrateur> findByUsername(String username);
+}
